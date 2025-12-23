@@ -1,0 +1,14 @@
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\bin\Debug\net10.0\week1firstapp.exe
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\bin\Debug\net10.0\week1firstapp.deps.json
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\bin\Debug\net10.0\week1firstapp.runtimeconfig.json
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\bin\Debug\net10.0\week1firstapp.dll
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\bin\Debug\net10.0\week1firstapp.pdb
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.csproj.CoreCompileInputs.cache
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.dll
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\refint\week1firstapp.dll
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.pdb
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\week1firstapp.genruntimeconfig.cache
+C:\Users\kkerl\source\repos\week1firstapp\week1firstapp\obj\Debug\net10.0\ref\week1firstapp.dll
